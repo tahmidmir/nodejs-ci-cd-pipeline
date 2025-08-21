@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+actions-runner/
+node_modules/
+.npm
+*.log
+dist/
+build/
+actions-runner/
